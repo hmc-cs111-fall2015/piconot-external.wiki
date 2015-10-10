@@ -2,7 +2,7 @@
 
 | Team  No.   | Partner 1   | Partner 2   | Partner 3   | Critiques   |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| **Team 1**  |             |             |             | Team 3      |
+| **Team 1**  |  Adam       |   Alex      |             | Team 3      |
 | **Team 2**  |             |             |             | Team 4      |
 | **Team 3**  |             |             |             | Team 5      |
 | **Team 4**  |             |             |             | Team 1      |
