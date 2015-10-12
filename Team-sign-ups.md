@@ -2,16 +2,14 @@
 
 | Team  No.   | Partner 1   | Partner 2   | Partner 3   | Critiques   |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| **Team 1**  |  Adam       |   Alex Oz. |             | Team 3      |
+| **Team 1**  |  Adam       |   Alex Oz.  |             | Team 3      |
 | **Team 2**  |             |             |             | Team 4      |
-| **Team 3**  |             |             |             | Team 5      |
+| **Team 3**  |  Anna       |   Daniel H. |             | Team 5      |
 | **Team 4**  |  Zoab       |   Daniel O. |             | Team 1      |
 | **Team 5**  |             |             |             | Team 2      |
 
 **Unpartnered:**
  * Alex P.
- * Anna
- * Daniel H
  * Justis
  * Kevin
  * Matt
